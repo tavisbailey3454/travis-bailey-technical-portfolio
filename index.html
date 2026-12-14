@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Travis Bailey | Technical Project Portfolio</title>
+    <title>Travis Bailey | Projects</title>
     <meta
       name="description"
-      content="Technical portfolio for Travis Bailey, featuring analytics, optimization, systems analysis, and supply chain coursework."
+      content="Travis Bailey: a live seat alert app, betting and crypto research, and class projects."
     >
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -15,7 +15,8 @@
       <nav class="nav" aria-label="Primary">
         <a class="brand" href="#top">Travis Bailey</a>
         <div class="nav-links">
-          <a href="#projects">Projects</a>
+          <a href="#independent">Projects</a>
+          <a href="#projects">Coursework</a>
           <a href="resume.html">Resume</a>
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
@@ -24,47 +25,87 @@
     </header>
 
     <main id="top">
-      <section class="hero">
+      <section class="hero hero-text">
         <div class="hero-copy">
-          <p class="eyebrow">Business Information Technology | Decision-Support Systems</p>
-          <h1>Technical coursework portfolio focused on Python, Excel automation, analytics, systems design, and process improvement.</h1>
-          <p>
-            Selected work from Spring 2026, VT Fall coursework, and a final Python optimization project. These projects
-            show how I use data, modeling, documentation, Excel automation, and application development to solve business
-            and technology problems.
-          </p>
+          <p class="eyebrow">Business Information Technology at Virginia Tech, May 2027</p>
+          <h1>I build things with data, then check if they actually work.</h1>
+          <p>My own projects are up top. My coursework is below.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#projects">View Projects</a>
-            <a class="button secondary" href="resume.html">View Resume</a>
-            <a class="button secondary" href="https://github.com/tavisbailey3454">GitHub Profile</a>
+            <a class="button primary" href="#independent">View projects</a>
+            <a class="button secondary" href="resume.html">Resume</a>
+            <a class="button secondary" href="https://github.com/tavisbailey3454">GitHub</a>
           </div>
         </div>
-        <figure class="hero-visual">
-          <img src="assets/images/staff-project-optimization.svg" alt="Illustrated dashboard for a Python staffing optimization app">
-        </figure>
       </section>
 
-      <section class="section intro" aria-labelledby="portfolio-summary">
-        <div>
-          <h2 id="portfolio-summary">What This Shows</h2>
-          <p>
-            The projects below were chosen because they align with internship roles in data analytics, business analysis,
-            IT systems, Excel automation, process automation, supply chain, and technical consulting.
-          </p>
+      <section class="section" id="independent" aria-labelledby="independent-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Built on my own</p>
+          <h2 id="independent-heading">Independent projects</h2>
         </div>
-        <ul class="proof-points">
-          <li>Built analytical workflows in Python, R, and Excel</li>
-          <li>Modeled business decisions with optimization and constraints</li>
-          <li>Created macro-enabled workbooks for order entry and database integration</li>
-          <li>Created diagrams and documentation for system requirements</li>
-          <li>Translated raw data into charts, summaries, and decision support</li>
-        </ul>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <img src="assets/images/seat-alert.png" alt="Screenshot of the live VT Seat Alert website">
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Python</span>
+                <span>SQLite</span>
+                <span>Web app</span>
+              </div>
+              <h3>VT Seat Alert</h3>
+              <p>Class full? This pings your phone when a seat opens. You type in the CRN and go do something else.</p>
+              <ul>
+                <li>Checks the Virginia Tech timetable every 60 seconds.</li>
+                <li>Shows past grades for the course and which sections are open.</li>
+                <li>First class is free. Invite friends and you can earn the paid plan.</li>
+              </ul>
+              <a href="https://seat-alert-web-production.up.railway.app">Try the live app</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/images/betting-backtest.png" alt="Bar chart of backtested return for different betting methods">
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Python</span>
+                <span>Modeling</span>
+                <span>Statistics</span>
+              </div>
+              <h3>Sports Betting Market Analytics</h3>
+              <p>I wanted to know if my model could beat Vegas. It couldn't, and I can show you why.</p>
+              <ul>
+                <li>Backtested on 22,063 soccer matches the model had never seen.</li>
+                <li>Picking bets with the model alone lost money.</li>
+                <li>Shopping for the best price mattered more than the model.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/images/trend-equity.png" alt="Backtest equity curve of the trend strategy compared with buy and hold">
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Python</span>
+                <span>pandas</span>
+                <span>Backtest</span>
+              </div>
+              <h3>Crypto Trend Research</h3>
+              <p>I tested popular chart strategies on crypto. Most fell apart once I counted trading fees.</p>
+              <ul>
+                <li>Kept the few of 50 strategies that held up and combined them.</li>
+                <li>Backtest on 2024-26 data I never tuned on: +11.8% a year.</li>
+                <li>That was less than holding Bitcoin, but the drops were much smaller.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </section>
 
       <section class="section" id="projects" aria-labelledby="project-heading">
         <div class="section-heading">
-          <p class="eyebrow">Featured Work</p>
-          <h2 id="project-heading">Eight Technical Projects</h2>
+          <p class="eyebrow">Coursework</p>
+          <h2 id="project-heading">Class projects</h2>
         </div>
 
         <div class="project-grid">
@@ -91,94 +132,6 @@
           </article>
 
           <article class="project-card">
-            <img src="assets/images/excel-vba-order-entry.svg" alt="Excel VBA order entry workbook visualization">
-            <div class="project-body">
-              <div class="project-meta">
-                <span>Excel</span>
-                <span>VBA</span>
-                <span>Order Entry</span>
-              </div>
-              <h3>Excel VBA Order Entry System</h3>
-              <p>
-                Built a macro-enabled Excel workbook around a Hokie Shirt order workflow, with separate sheets for order
-                entry, order history, product data, and customer data.
-              </p>
-              <ul>
-                <li>Designed a structured order-entry form with customer and product lookups.</li>
-                <li>Organized transaction history, product list, and customer list sheets.</li>
-                <li>Demonstrates Excel application design and workbook automation concepts.</li>
-              </ul>
-              <a href="projects/excel-vba-order-entry/lab-9-order-entry.xlsm">Download workbook</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <img src="assets/images/excel-database-integration.svg" alt="Excel database integration workflow visualization">
-            <div class="project-body">
-              <div class="project-meta">
-                <span>Excel</span>
-                <span>Database</span>
-                <span>Automation</span>
-              </div>
-              <h3>Excel Database Integration Lab</h3>
-              <p>
-                Completed a macro-enabled workbook that walks through database location setup, query entry, macro
-                execution, and result output in Excel.
-              </p>
-              <ul>
-                <li>Shows database integration thinking inside a familiar business tool.</li>
-                <li>Uses a guided workflow from query setup to output review.</li>
-                <li>Supports roles involving reporting, data access, and process automation.</li>
-              </ul>
-              <a href="projects/excel-database-integration/lab-11-database-integration.xlsm">Download workbook</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <img src="assets/images/accounting-analytics.svg" alt="Accounting and inventory analytics workbook collection visualization">
-            <div class="project-body">
-              <div class="project-meta">
-                <span>Excel</span>
-                <span>Analytics</span>
-                <span>Finance</span>
-              </div>
-              <h3>VT Fall Accounting and Inventory Analytics</h3>
-              <p>
-                Added a set of Excel analytics workbooks covering a 30,000+ row inventory transaction dataset, SKU alerts,
-                return-ratio analysis, loan and lease modeling, and pro forma income-statement work.
-              </p>
-              <ul>
-                <li>Analyzed inventory transactions, SKU lists, returns, and sales activity.</li>
-                <li>Built formula-driven loan, lease, future net income, and budget analysis sheets.</li>
-                <li>Shows practical Excel modeling for business analytics and operations roles.</li>
-              </ul>
-              <a href="projects/vt-fall-accounting-analytics/README.md">View project summary</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <img src="assets/images/kmeans-text-clustering.svg" alt="K-means text clustering visualization">
-            <div class="project-body">
-              <div class="project-meta">
-                <span>R</span>
-                <span>Text Mining</span>
-                <span>K-means</span>
-              </div>
-              <h3>K-means Text Clustering</h3>
-              <p>
-                Built an R workflow to clean a financial news sentiment dataset, tokenize documents, remove stop words,
-                create TF-IDF features, and cluster text into interpretable groups.
-              </p>
-              <ul>
-                <li>Sampled documents while preserving the original sentiment distribution.</li>
-                <li>Generated cluster-size, sentiment-alignment, top-word, and PCA visualizations.</li>
-                <li>Exported summary CSVs for presentation and reporting.</li>
-              </ul>
-              <a href="projects/kmeans-text-clustering/kmeans_text_clustering.R">View R workflow</a>
-            </div>
-          </article>
-
-          <article class="project-card">
             <img src="assets/images/r-data-story.svg" alt="R data story visualization">
             <div class="project-body">
               <div class="project-meta">
@@ -201,6 +154,27 @@
           </article>
 
           <article class="project-card">
+            <img src="assets/images/accounting-analytics.svg" alt="Accounting and inventory analytics workbook collection visualization">
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Excel</span>
+                <span>Analytics</span>
+                <span>Finance</span>
+              </div>
+              <h3>VT Fall Accounting and Inventory Analytics</h3>
+              <p>
+                Excel workbooks covering a 30,000+ row inventory transaction dataset, SKU alerts,
+                return-ratio analysis, loan and lease modeling, and pro forma income-statement work.
+              </p>
+              <ul>
+                <li>Analyzed inventory transactions, SKU lists, returns, and sales activity.</li>
+                <li>Built formula-driven loan, lease, future net income, and budget analysis sheets.</li>
+              </ul>
+              <a href="projects/vt-fall-accounting-analytics/README.md">View project summary</a>
+            </div>
+          </article>
+
+          <article class="project-card">
             <img src="assets/images/comic-store-systems-analysis.svg" alt="Systems analysis diagram for comic store project">
             <div class="project-body">
               <div class="project-meta">
@@ -217,31 +191,8 @@
                 <li>Documented inventory add/update/remove, catalog browsing, cart management, and order finalization.</li>
                 <li>Created use-case, activity, swimlane, class, sequence, state machine, and package diagrams.</li>
                 <li>Mapped Comic, ShoppingCart, Order, Customer Account, worker, customer, and employee responsibilities.</li>
-                <li>Added contracts for comic creation, cart additions, and purchased-comic recording.</li>
               </ul>
               <a href="projects/comic-store-systems-analysis/ComicStore-systems-analysis.docx">Download full analysis</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <img src="assets/images/supply-chain-planning.svg" alt="Supply chain planning flow from demand to reorder and material requirements">
-            <div class="project-body">
-              <div class="project-meta">
-                <span>Supply Chain</span>
-                <span>Operations</span>
-                <span>Planning</span>
-              </div>
-              <h3>Supply Chain Planning Analysis</h3>
-              <p>
-                Selected operations coursework covering inventory planning, control charts, reorder points, and material
-                requirements planning. This work connects analytical decision rules with supply chain execution.
-              </p>
-              <ul>
-                <li>Worked through reorder point and material requirements planning logic.</li>
-                <li>Applied operations tools to production, inventory, and process-control decisions.</li>
-                <li>Supports internship roles involving logistics, procurement, analytics, or process automation.</li>
-              </ul>
-              <a href="projects/supply-chain-planning/README.md">View project summary</a>
             </div>
           </article>
         </div>
@@ -249,14 +200,14 @@
 
       <section class="section skills" id="skills" aria-labelledby="skills-heading">
         <div class="section-heading">
-          <p class="eyebrow">Technical Alignment</p>
-          <h2 id="skills-heading">Skills Demonstrated</h2>
+          <p class="eyebrow">Tools</p>
+          <h2 id="skills-heading">Skills</h2>
         </div>
         <div class="skill-list">
           <span>Python</span>
           <span>R</span>
           <span>Excel VBA</span>
-          <span>SQL-ready data thinking</span>
+          <span>SQL</span>
           <span>Excel and analytics</span>
           <span>Database integration</span>
           <span>Optimization modeling</span>
@@ -271,7 +222,7 @@
       <section class="section contact" id="contact" aria-labelledby="contact-heading">
         <div>
           <p class="eyebrow">Contact</p>
-          <h2 id="contact-heading">Interested in data, systems, cyber, and business technology internships.</h2>
+          <h2 id="contact-heading">I'm looking for a full-time job starting May 2027.</h2>
         </div>
         <div class="contact-links">
           <a href="mailto:Travis05@vt.edu">Travis05@vt.edu</a>
