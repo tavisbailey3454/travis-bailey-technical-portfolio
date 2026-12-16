@@ -27,7 +27,7 @@ GitHub Pages-ready portfolio site for selected Spring 2026 technical coursework,
 After publishing, add this to the resume header or projects section:
 
 ```text
-Portfolio: https://tavisbailey3454.github.io/travis-bailey-technical-portfolio/
+Portfolio: https://Travisbailey3454.github.io/travis-bailey-technical-portfolio/
 ```
 
 If the repository name changes, GitHub Pages will use the new repository name in the URL.
